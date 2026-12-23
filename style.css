@@ -1,0 +1,9 @@
+:root{--bs-primary:#0b3d91;--bs-primary-rgb:11,61,145;--bs-body-font-family:"Poppins",sans-serif;--bs-link-color:#0b3d91;--bs-link-color-rgb:11,61,145}
+.btn-primary{--bs-btn-bg:#0b3d91;--bs-btn-border-color:#0b3d91;--bs-btn-hover-bg:#c8102e;--bs-btn-hover-border-color:#c8102e;--bs-btn-active-bg:#06245a;--bs-btn-active-border-color:#06245a}
+.card{transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 .75rem 1.5rem rgb(11 61 145 / .25)!important}
+.titre{animation:entree .8s ease-out both;margin-bottom:1.5rem}
+@keyframes entree{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
+.carousel{max-width:54rem;margin-inline:auto}
+.carousel-item img{aspect-ratio:3/2;object-fit:contain;background:#eef2fb}
+@media (prefers-reduced-motion:reduce){.card,.titre{animation:none;transition:none}}
